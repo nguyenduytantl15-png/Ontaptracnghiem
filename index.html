@@ -187,12 +187,6 @@ ol.steps{padding-left:20px;margin:6px 0} ol.steps li{margin-bottom:5px}
 .ibtn{flex:none;min-height:40px;padding:0 10px;border-radius:7px;border:1px solid var(--line);background:var(--paper);cursor:pointer;font-size:13px}
 .ibtn.has{border-color:var(--ok);color:var(--ok)}
 .othumb{margin:-2px 0 8px 48px}
-.pairbox{border:1px solid var(--line);border-radius:9px;padding:10px;margin-bottom:8px;background:var(--paper)}
-.pairbox .erow{margin-bottom:6px}
-.mcol{display:grid;gap:6px;margin:0 0 12px;padding:10px 12px;border:1px dashed var(--line);border-radius:9px;background:var(--surface)}
-.mcol .mi{display:flex;gap:10px;align-items:flex-start}
-.mcol .let{flex:none}
-.expimg{display:block;max-width:100%;max-height:260px;border-radius:8px;background:#fff;margin-top:8px;cursor:zoom-in}
 /* Khối, bài giao */
 .chips{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 6px}
 .chip{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:6px 14px;cursor:pointer;min-height:36px}
@@ -244,7 +238,7 @@ textarea.essay{min-height:150px;font-size:16px}
 <div id="toast" role="status"></div>
 
 <script id="app-config" type="application/json">{"studentOnly":true}</script>
-<script id="bank-data" type="application/json">{"meta":{"title":"Ôn tập Tin học 8","subject":"Bộ câu hỏi mẫu – thay bằng câu hỏi của thầy cô","sheetUrl":"https://script.google.com/macros/s/AKfycbx_4knkUfMQaPJxaCzUd2BiQzjOvbwEZg3xj30L2H5MK9Pofi7o8H3DpKwuIr59rj4bRg/exec","siteUrl":"","freePractice":true,"savedAt":1796440438653,"types":{"tf":true,"sa":true,"match":true,"essay":true}},"assignments":[],"topics":[{"id":"t1","khoi":"8","chuong":"Máy tính và cộng đồng","ten":"Lịch sử phát triển máy tính"},{"id":"t2","khoi":"8","chuong":"Giải quyết vấn đề với sự trợ giúp của máy tính","ten":"Thuật toán và chương trình"},{"id":"mcw40ctn","khoi":"","chuong":"","ten":"Ôn tập Tin học 9"}],"questions":[{"id":"q1","topicId":"t1","type":"mc","stem":"Máy tính điện tử thế hệ thứ nhất sử dụng linh kiện chính nào?","options":["Đèn điện tử chân không","Bóng bán dẫn (transistor)","Mạch tích hợp (IC)","Mạch tích hợp cỡ rất lớn (VLSI)"],"answer":0,"explain":"Máy tính thế hệ thứ nhất dùng đèn điện tử chân không nên rất to, nặng và tốn nhiều điện."},{"id":"q2","topicId":"t1","type":"mc","stem":"Linh kiện chính của máy tính thế hệ thứ hai là gì?","options":["Đèn điện tử chân không","Bóng bán dẫn (transistor)","Mạch tích hợp (IC)","Bộ vi xử lí"],"answer":1,"explain":"Bóng bán dẫn thay cho đèn điện tử giúp máy tính nhỏ hơn, ít tốn điện hơn."},{"id":"q3","topicId":"t1","type":"tf","stem":"Cho các phát biểu về sự phát triển của máy tính:","items":[{"text":"Máy tính thế hệ sau thường nhỏ gọn hơn và tiêu thụ ít điện năng hơn thế hệ trước.","ok":true},{"text":"Máy tính thế hệ thứ ba sử dụng mạch tích hợp.","ok":true},{"text":"Máy tính thế hệ thứ nhất có kích thước nhỏ, có thể đặt trên bàn.","ok":false},{"text":"Máy tính thế hệ thứ tư sử dụng đèn điện tử chân không.","ok":false}],"explain":""},{"id":"q4","topicId":"t1","type":"sa","stem":"Máy tính cơ học Pascaline do Blaise Pascal chế tạo vào năm nào? (Viết số)","answers":["1642"],"explain":""},{"id":"q5","topicId":"t2","type":"mc","stem":"Trong Scratch, khối lệnh nào dùng để lặp lại một nhóm lệnh với số lần xác định?","options":["lặp lại 10","liên tục","nếu ... thì","đợi 1 giây"],"answer":0,"explain":"Khối \"lặp lại 10\" lặp đúng số lần ghi trong ô; khối \"liên tục\" lặp mãi không dừng."},{"id":"q6","topicId":"t2","type":"mc","stem":"Cấu trúc điều khiển nào dùng để chọn công việc cần làm tùy theo điều kiện đúng hay sai?","options":["Cấu trúc tuần tự","Cấu trúc rẽ nhánh","Cấu trúc lặp","Cấu trúc dữ liệu"],"answer":1,"explain":""},{"id":"q7","topicId":"t2","type":"sa","stem":"Trong Scratch, biểu thức 17 mod 5 cho kết quả bằng bao nhiêu?","answers":["2"],"explain":"mod là phép lấy phần dư: 17 = 5 × 3 + 2."},{"id":"q8","topicId":"t2","type":"tf","stem":"Cho các phát biểu về thuật toán và chương trình:","items":[{"text":"Chương trình máy tính là thuật toán được viết bằng ngôn ngữ mà máy tính hiểu được.","ok":true},{"text":"Ba cấu trúc điều khiển cơ bản là tuần tự, rẽ nhánh và lặp.","ok":true},{"text":"Một bài toán chỉ có duy nhất một thuật toán để giải.","ok":false},{"text":"Các lệnh trong khối \"liên tục\" chỉ được thực hiện đúng một lần.","ok":false}],"explain":""}]}</script>
+<script id="bank-data" type="application/json">{"meta":{"title":"Ôn tập Tin học","subject":"Bộ câu hỏi mẫu – thay bằng câu hỏi của thầy cô","sheetUrl":"https://script.google.com/macros/s/AKfycbx_4knkUfMQaPJxaCzUd2BiQzjOvbwEZg3xj30L2H5MK9Pofi7o8H3DpKwuIr59rj4bRg/exec","siteUrl":"","freePractice":true,"savedAt":1798032671046,"types":{"tf":true,"sa":true,"match":true,"essay":true}},"assignments":[],"topics":[{"id":"mcw40ctn","khoi":"","chuong":"","ten":"Ôn tập Tin học 9"},{"id":"hn1riwb8","khoi":"9","chuong":"","ten":"Đề cương ôn tập HKI"}],"questions":[{"id":"5pjw1z6l","type":"mc","stem":"Thiết bị nào sau đây có gắn bộ xử lí thông tin được sử dụng phổ biến trong lĩnh vực y tế để hỗ trợ chẩn đoán hình ảnh bên trong cơ thể người bệnh?","explain":"","options":["Nhiệt kế thủy ngân đo thân nhiệt.","Ống nghe cơ học của bác sĩ.","Cân sức khỏe dùng lò xo cơ học.","Máy chụp cộng hưởng từ (MRI)."],"answer":3,"topicId":"hn1riwb8"},{"id":"e2eotyv9","type":"mc","stem":"Khả năng nổi bật nào của máy tính giúp các nhà khoa học dự báo thời tiết và mô phỏng biến đổi khí hậu hiệu quả?","explain":"","options":["Khả năng tự sáng tạo ra các quy luật tự nhiên mới.","Khả năng thay thế hoàn toàn tư duy của các chuyên gia.","Khả năng lưu trữ dữ liệu mà không cần nguồn điện.","Khả năng tính toán nhanh với khối lượng dữ liệu lớn."],"answer":3,"topicId":"hn1riwb8"},{"id":"695etgq0","type":"mc","stem":"Việc ứng dụng hệ thống học tập trực tuyến (LMS) và học liệu số tác động như thế nào đến hoạt động giáo dục hiện nay?","explain":"","options":["Làm giảm hoàn toàn vai trò hướng dẫn của giáo viên trên lớp.","Khiến học sinh chỉ có thể học tập khi có kết nối mạng tốc độ cao.","Giúp người học chủ động về thời gian, không gian và cá nhân hóa việc học.","Loại bỏ hoàn toàn nhu cầu giao tiếp và thảo luận nhóm giữa học sinh."],"answer":2,"topicId":"hn1riwb8"},{"id":"shdy4uro","type":"mc","stem":"Ví dụ nào sau đây thể hiện rõ nhất tác động tích cực của công nghệ thông tin đối với việc cải cách thủ tục hành chính trong xã hội?","explain":"","options":["Người dân nộp hồ sơ đăng kí khai sinh trực tuyến qua Cổng Dịch vụ công Quốc gia.","Người dân đến trực tiếp trụ sở ủy ban để xếp hàng lấy số thứ tự bằng giấy.","Cán bộ lưu trữ toàn bộ hồ sơ công dân bằng sổ ghi chép tay trong tủ khóa.","Cơ quan thông báo lịch tiếp dân bằng cách dán giấy tại bảng tin trước cổng."],"answer":0,"topicId":"hn1riwb8"},{"id":"iwgw55ot","type":"mc","stem":"Vi phạm quy định nào sau đây có thể dẫn đến xử phạt pháp luật?","explain":"","options":["Đăng tải hình ảnh gia đình cá nhân.","Tìm kiếm thông tin trên các trang mạng chính thống.","Tự ý chia sẻ mật khẩu tài khoản của người khác.","Sử dụng mạng xã hội cho mục đích học tập."],"answer":2,"topicId":"hn1riwb8"},{"id":"8zkbg3m4","type":"mc","stem":"Hành vi nào sau đây vừa vi phạm pháp luật vừa thiếu văn hóa khi tham gia hoạt động trên môi trường số?","explain":"","options":["Gửi lời chúc mừng sinh nhật bạn bè qua ứng dụng nhắn tin.","Chia sẻ bài viết tuyên truyền bảo vệ môi trường từ trang báo chính thống.","Tham gia thảo luận, góp ý lịch sự trên diễn đàn học tập của lớp.","Đăng tải hình ảnh, thông tin sai sự thật để bôi nhọ danh dự người khác."],"answer":3,"topicId":"hn1riwb8"},{"id":"tbr1coeq","type":"mc","stem":"Phần mềm nào sau đây là phần mềm mô phỏng hỗ trợ học sinh tìm hiểu và thực hành lắp ráp mạch điện vật lí?","explain":"","options":["PhET Interactive Simulations.","Microsoft Word.","Windows Media Player.","Unikey."],"answer":0,"topicId":"hn1riwb8"},{"id":"ikp145bo","type":"mc","stem":"Khi khai thác phần mềm mô phỏng pha màu (https://trycolors.com/), học sinh thu nhận được kiến thức nào sau đây?","explain":"","options":["Cách lập trình tạo ra một phần mềm chỉnh sửa ảnh chuyên nghiệp.","Cách sửa chữa các linh kiện phần cứng của màn hình máy tính.","Cách tạo ra các màu sắc khác nhau khi phối hợp những tỉ lệ màu cơ bản.","Cách tính toán chi phí sản xuất mực in trong công nghiệp."],"answer":2,"topicId":"hn1riwb8"},{"id":"zgt3lyzl","type":"mc","stem":"Khi chuẩn bị bài trình chiếu giới thiệu vẻ đẹp danh lam thắng cảnh quê hương, cách sử dụng hình ảnh nào sau đây là hợp lí nhất?","explain":"","options":["Chèn thật nhiều ảnh nhỏ chồng lên nhau kín hết diện tích trang chiếu.","Chọn hình ảnh có độ phân giải thấp, bị vỡ nét nhưng có hiệu ứng nhấp nháy.","Chọn hình ảnh sắc nét, đúng chủ đề, kích thước cân đối và có chú thích ngắn gọn.","Dùng một hình ảnh làm nền rối mắt khiến chữ tiêu đề không thể đọc được."],"answer":2,"topicId":"hn1riwb8"},{"id":"5dxi70yg","type":"mc","stem":"Trong bài thuyết trình nhóm về chủ đề an toàn giao thông, việc chèn một đoạn video ngắn khoảng 30 giây minh họa tình huống thực tế có tác dụng gì?","explain":"","options":["Giúp người nghe dễ hình dung vấn đề và tăng tính thuyết phục cho bài trình bày.","Giúp nhóm thuyết trình kéo dài thời gian mà không cần chuẩn bị lời thoại.","Thay thế hoàn toàn nội dung chữ và các ý chính trên tất cả các trang chiếu.","Làm cho tệp trình chiếu có dung lượng lớn hơn để thể hiện sự đầu tư."],"answer":0,"topicId":"hn1riwb8"},{"id":"hkehillx","type":"mc","stem":"Trong phần mềm bảng tính Excel, công cụ Data Validation (Xác thực dữ liệu) được sử dụng để làm gì khi lập bảng quản lí thu chi quỹ lớp?","explain":"","options":["Tự động tính tổng số tiền đã chi tiêu trong từng tháng của lớp.","Hạn chế loại dữ liệu hoặc giá trị được nhập vào ô tính nhằm tránh sai sót.","Tự động vẽ biểu đồ so sánh các khoản thu và khoản chi trong học kì.","Sắp xếp danh sách các khoản chi theo thứ tự từ lớn đến nhỏ."],"answer":1,"topicId":"hn1riwb8"},{"id":"ozlxs8jw","type":"mc","stem":"Trong bảng tính quản lí chi tiêu gia đình, công thức =COUNTIF(C3:C20, \"Ăn uống\") thực hiện yêu cầu nào sau đây?","explain":"","options":["Tính tổng số tiền của tất cả các khoản chi thuộc mục \"Ăn uống\".","Đếm số lần phát sinh khoản chi thuộc mục \"Ăn uống\" trong vùng C3:C20.","Tìm khoản chi có giá trị lớn nhất trong vùng dữ liệu từ C3 đến C20.","Kiểm tra xem trong vùng C3:C20 có ô nào bị nhập sai định dạng hay không."],"answer":1,"topicId":"hn1riwb8"},{"id":"r0ugljmc","type":"mc","stem":"Thiết bị nào sau đây có gắn bộ xử lí thông tin thường dùng tại các siêu thị, cửa hàng để quét mã vạch và tính tiền tự động cho khách hàng?","explain":"","options":["Xe đẩy hàng bằng kim loại.","Kệ trưng bày sản phẩm bằng gỗ.","Giỏ đựng hàng bằng nhựa.","Máy quét mã vạch kết nối máy tính tiền."],"answer":3,"topicId":"hn1riwb8"},{"id":"1zu96piw","type":"mc","stem":"Ứng dụng nào sau đây thể hiện rõ khả năng xử lí tự động và chính xác của máy tính trong lĩnh vực sản xuất công nghiệp?","explain":"","options":["Công nhân đóng gói sản phẩm thủ công bằng tay.","Nhân viên kiểm đếm số lượng hàng hóa bằng sổ ghi chép.","Quản lí vận chuyển hàng hóa bằng xe đẩy cơ học.","Cánh tay rô-bốt lắp ráp linh kiện ô tô theo chương trình lập sẵn."],"answer":3,"topicId":"hn1riwb8"},{"id":"m3f0f603","type":"mc","stem":"Việc triển khai sổ liên lạc điện tử và học bạ số trong nhà trường mang lại lợi ích thiết thực nào sau đây cho giáo dục?","explain":"","options":["Thay thế hoàn toàn các buổi họp phụ huynh và trao đổi trực tiếp.","Khiến giáo viên không cần theo dõi quá trình rèn luyện của học sinh.","Giúp nhà trường, phụ huynh kết nối nhanh chóng và lưu trữ minh bạch.","Làm tăng khối lượng giấy tờ hành chính cần in ấn mỗi cuối học kì."],"answer":2,"topicId":"hn1riwb8"},{"id":"xj8tpins","type":"mc","stem":"Hoạt động nào sau đây minh họa tác động của công nghệ thông tin làm thay đổi phương thức giao dịch tài chính trong xã hội hiện đại?","explain":"","options":["Khách hàng chuyển khoản và thanh toán hóa đơn bằng mã QR trên điện thoại.","Khách hàng mang tiền mặt đến quầy giao dịch để nộp tiền vào tài khoản.","Nhân viên ngân hàng đối chiếu sổ sách thu chi bằng máy tính bỏ túi cầm tay.","Người dân gửi thư qua đường bưu điện để thông báo xác nhận thanh toán."],"answer":0,"topicId":"hn1riwb8"},{"id":"05jyiboq","type":"mc","stem":"Theo quy định của pháp luật Việt Nam về sử dụng dịch vụ Internet, người dùng có trách nhiệm nào sau đây khi chia sẻ thông tin trên mạng?","explain":"","options":["Tự do đăng tải mọi bí mật đời tư của người khác nếu thấy thú vị.","Chịu trách nhiệm trước pháp luật về nội dung thông tin do mình đăng tải.","Được phép chia sẻ tin đồn thất thiệt miễn là không nêu rõ họ tên.","Chỉ cần tuân thủ quy định pháp luật khi sử dụng tài khoản có tích xanh."],"answer":1,"topicId":"hn1riwb8"},{"id":"uuo6exlc","type":"mc","stem":"Hành vi nào sau đây là hành vi vi phạm pháp luật khi hoạt động trên môi trường số?","explain":"","options":["Tìm kiếm tài liệu ôn tập môn Toán trên trang web học trực tuyến.","Gửi thư điện tử trao đổi bài tập nhóm với các bạn trong lớp.","Đăng tải bức ảnh phong cảnh quê hương do chính mình chụp.","Truy cập trái phép vào tài khoản mạng xã hội của người khác để đọc tin nhắn."],"answer":3,"topicId":"hn1riwb8"},{"id":"w6my3tp0","type":"mc","stem":"Phần mềm nào sau đây là phần mềm mô phỏng giúp học sinh vẽ hình, dựng đồ thị và khám phá các tính chất hình học trực quan?","explain":"","options":["GeoGebra.","Notepad.","Paint.","WinRAR."],"answer":0,"topicId":"hn1riwb8"},{"id":"4l55lo32","type":"mc","stem":"Đối tượng môn học chính mà các mô phỏng tương tác trên trang web PhET tập trung hỗ trợ là gì?","explain":"","options":["Ngữ văn, Lịch sử và Địa lí.","Ngoại ngữ, Âm nhạc và Mỹ thuật.","Khoa học tự nhiên (Vật lí, Hóa học, Sinh học, Khoa học Trái Đất) và Toán học.","Giáo dục thể chất và Giáo dục công dân."],"answer":2,"topicId":"hn1riwb8"},{"id":"m8p61wod","type":"mc","stem":"Trong bài báo cáo kết quả khảo sát thói quen đọc sách của học sinh toàn trường, việc sử dụng biểu đồ hình tròn có tác dụng gì?","explain":"","options":["Giúp người xem dễ dàng nhận biết tỉ lệ phần trăm của từng thể loại sách được yêu thích.","Giúp người trình bày liệt kê chi tiết họ tên của tất cả học sinh tham gia khảo sát.","Thay thế hoàn toàn phần nhận xét, đánh giá và kết luận của nhóm nghiên cứu.","Làm cho trang chiếu có nhiều màu sắc nổi bật hơn mà không cần quan tâm số liệu."],"answer":0,"topicId":"hn1riwb8"},{"id":"mio3ptog","type":"mc","stem":"Để áp dụng Data Validation cho một ô, bạn thực hiện như thế nào?","explain":"","options":["Chọn ô, vào thẻ Review, chọn Protect Sheet.","Chọn ô, vào thẻ Data, chọn Data Validation.","Chọn ô, vào thẻ Formulas, chọn Name Manager.","Chọn ô, vào thẻ Home, chọn Format Cells."],"answer":1,"topicId":"hn1riwb8"},{"id":"riwy6ayz","type":"mc","stem":"Trong bảng tính quản lí quỹ lớp, công thức =COUNTIF(D4:D30, \">200\") trả về kết quả nào sau đây?","explain":"","options":["Tổng số tiền của các khoản thu lớn hơn 200 trong vùng D4:D30.","Số lượng ô tính trong vùng D4:D30 có giá trị số lớn hơn 200.","Giá trị trung bình cộng của các ô có số tiền lớn hơn 200.","Vị trí dòng đầu tiên có giá trị lớn hơn 200 trong vùng D4:D30."],"answer":1,"topicId":"hn1riwb8"},{"id":"kd9tpr4o","type":"tf","stem":"Chuẩn bị cho buổi ngoại khóa tìm hiểu về các di tích lịch sử tại địa phương, bạn Minh tìm kiếm thông tin trên Internet và thấy hai nguồn: một bài đăng cá nhân trên mạng xã hội từ năm 2015 không rõ tác giả và một bài viết giới thiệu trên Cổng thông tin điện tử của Sở Văn hóa, Thể thao và Du lịch tỉnh mới cập nhật năm nay.","explain":"","items":[{"text":"Việc kiểm tra chất lượng thông tin trước khi sử dụng giúp Minh tránh đưa kiến thức sai lệch vào bài giới thiệu của nhóm.","ok":true},{"text":"Bài đăng cá nhân từ năm 2015 vẫn đảm bảo tính mới và tính chính xác cao nên Minh có thể sử dụng ngay mà không cần kiểm chứng.","ok":false},{"text":"Nếu Minh chia sẻ thông tin chưa được kiểm chứng lên nhóm lớp, các bạn khác có thể hiểu sai về giá trị lịch sử của di tích.","ok":true},{"text":"Một thông tin chỉ cần trình bày dài dòng, nhiều hình ảnh minh họa thì được xem là đảm bảo tính đầy đủ và tính sử dụng được.","ok":false}],"topicId":"hn1riwb8"},{"id":"70he980t","type":"tf","stem":"Nhóm của bạn Lan sử dụng phần mềm sơ đồ tư duy để hệ thống hóa kiến thức ôn tập môn Tin học và chuẩn bị báo cáo dự án học tập trước lớp.","explain":"","items":[{"text":"Phần mềm sơ đồ tư duy cho phép đính kèm tệp văn bản chi tiết vào các nhánh để giải thích rõ hơn cho từ khóa.","ok":true},{"text":"Sơ đồ tư duy chỉ hỗ trợ nhập văn bản ngắn gọn, không thể chèn thêm hình ảnh minh họa vào các nhánh nội dung.","ok":false},{"text":"Học sinh có thể đính kèm tệp trang tính chứa bảng số liệu thống kê trực tiếp vào một nhánh của sơ đồ tư duy.","ok":true},{"text":"Việc đính kèm video vào sơ đồ tư duy là không thực hiện được vì sơ đồ tư duy chỉ là một bức ảnh tĩnh.","ok":false}],"topicId":"hn1riwb8"},{"id":"uy0fwghc","type":"tf","stem":"Khi tạo bài trình chiếu hoặc sơ đồ tư duy, học sinh cần tuân thủ một số nguyên tắc để việc trình bày thông tin trở nên trực quan, rõ ràng và thu hút người xem.","explain":"","items":[{"text":"Sử dụng hình ảnh, biểu đồ, video phải phù hợp với nội dung và tình huống trình bày.","ok":true},{"text":"Có thể dùng rất nhiều màu sắc khác nhau trên cùng một trang chiếu để tạo sự nổi bật.","ok":true},{"text":"Nên sử dụng cỡ chữ lớn hơn cho tiêu đề và các nhánh chính trong sơ đồ tư duy.","ok":false},{"text":"Không nên đưa video vì có dung lượng lớn không phù hợp để dễ chia sẻ trong môi trường số.","ok":false}],"topicId":"hn1riwb8"},{"id":"xxxtpmnj","type":"tf","stem":"Khi nhập dữ liệu vào bảng tính, công cụ Data Validation giúp kiểm soát dữ liệu và đảm bảo tính thống nhất. Hãy cho biết các phát biểu sau đúng hay sai.","explain":"","items":[{"text":"Data Validation có thể tạo danh sách thả xuống để chọn dữ liệu thay vì gõ thủ công.","ok":true},{"text":"Nếu nhập dữ liệu khác với danh sách đã thiết lập, Excel sẽ báo lỗi.","ok":true},{"text":"Có thể dùng Data Validation để giới hạn giá trị số tiền phải lớn hơn 0.","ok":true},{"text":"Data Validation chỉ kiểm soát được dữ liệu dạng chữ, không áp dụng được cho ngày tháng hoặc số.","ok":false}],"topicId":"hn1riwb8"},{"id":"m3y0zmc0","type":"essay","stem":"Trong học tập các môn khoa học tự nhiên, phần mềm mô phỏng ngày càng được sử dụng rộng rãi.\na) Hãy nêu 02 phần mềm mô phỏng mà em biết hoặc đã được học.\nb) Giải thích vì sao việc mô phỏng thế giới thực nhờ máy tính lại giúp con người khám phá tri thức và giải quyết vấn đề hiệu quả.\nc) Nêu lợi ích của phần mềm mô phỏng.\nGợi ý trả lời:\n- Nêu đúng ví dụ về phần mềm mô phỏng (ví dụ: PhET, trycolors, Crocodile Physics, ChemLab, GeoGebra,...).\n- Phần mềm mô phỏng thể hiện trực quan sự vận động của một đối tượng, cho phép người dùng tương tác và tìm hiểu cách thức hoạt động của đối tượng đó.\n- Lợi ích của phần mềm mô phỏng là hỗ trợ nghiên cứu đối tượng một cách toàn diện, sinh động và an toàn với chi phí thấp hơn nghiên cứu trực tiếp trong thực tế.","explain":"","topicId":"hn1riwb8"},{"id":"wg8rgecc","type":"essay","stem":"Nhóm của em được giao nhiệm vụ thực hiện dự án tuyên truyền \"Sử dụng mạng xã hội an toàn và văn minh\" cho học sinh toàn trường. Để chuẩn bị và báo cáo sản phẩm của nhóm, em hãy nêu một số lưu ý khi sử dụng biểu đồ, hình ảnh, video…và lợi ích của chúng khi đính kèm vào sơ đồ tư duy.\nGợi ý trả lời Cần chú ý:\n- Sử dụng đúng công cụ trực quan.\n- Đảm bảo chất lượng dữ liệu.\n- Có thể đính kèm văn bản, hình ảnh, video, trang tính vào sơ đồ tư duy giúp trình bày thông tin đầy đủ và hiệu quả.","explain":"","topicId":"hn1riwb8"}]}</script>
 
 <script>
 "use strict";
@@ -261,10 +255,6 @@ const OPT_TYPES = ["tf", "sa", "match", "essay"];
 const enabledTypes = () => ["mc", ...OPT_TYPES.filter(t => bank.meta.types?.[t] !== false)];
 const isObj = q => q.type !== "essay";
 const matchRight = (q, i) => i < q.right.length ? q.right[i] : (q.extra || [])[i - q.right.length];
-const matchRightImg = (q, i) => i < q.right.length ? (q.rightImgs?.[i] || "") : "";
-const shortTxt = (t, img) => t ? (t.length > 40 ? t.slice(0, 38) + "…" : t) : img ? "(hình)" : "";
-const l0 = (q, i) => q.left[i];
-const qHasImg = q => !!(q.img || q.explainImg || q.optImgs?.some(Boolean) || q.items?.some(x => x.img) || q.leftImgs?.some(Boolean) || q.rightImgs?.some(Boolean));
 
 function lsGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
 function lsSet(k, v) { try { localStorage.setItem(k, v); return true; } catch (e) { return false; } }
@@ -567,18 +557,16 @@ function renderQuiz(v) {
   } else if (q.type === "tf") {
     body = it.order.map((o, p) => {
       const r = it.resp[p], truth = q.items[o].ok, rc = it.checked ? (r === truth ? "ok" : "bad") : "";
-      return `<div class="tf ${rc}"><span class="pl">${L_LO[p]})</span><span class="txt">${esc(q.items[o].text)}${imgTag(q.items[o].img, "oimg", true)}</span>
+      return `<div class="tf ${rc}"><span class="pl">${L_LO[p]})</span><span class="txt">${esc(q.items[o].text)}</span>
         <div class="ctl"><button class="${r === true ? "sel" : ""}" data-act="tf" data-pos="${p}" data-v="1" ${dis}>Đúng</button><button class="${r === false ? "sel" : ""}" data-act="tf" data-pos="${p}" data-v="0" ${dis}>Sai</button>
         ${it.checked ? `<span class="truth">Đáp án: ${truth ? "Đúng" : "Sai"}</span>` : ""}</div></div>`;
     }).join("");
   } else if (q.type === "match") {
-    const L = o => L_UP[it.order.indexOf(o)] || "?";
-    body = `<div class="mcol" aria-label="Cột ý ghép">${it.order.map((o, p) => `<div class="mi"><span class="let">${L_UP[p]}</span><span class="txt">${esc(matchRight(q, o))}${imgTag(matchRightImg(q, o), "oimg", true)}</span></div>`).join("")}</div>` +
-    q.left.map((l, i) => {
+    body = q.left.map((l, i) => {
       const r = it.resp[i], rc = it.checked ? (r === i ? "ok" : "bad") : "";
-      return `<div class="tf ${rc}"><span class="pl">${i + 1}.</span><span class="txt">${esc(l)}${imgTag(q.leftImgs?.[i], "oimg", true)}</span>
-        <div class="ctl" style="display:block"><select data-change="match" data-i="${i}" ${dis} aria-label="Ghép ý ${i + 1} với"><option value="">Ghép với…</option>${it.order.map((o, p) => `<option value="${o}" ${r === o ? "selected" : ""}>${L_UP[p]}. ${esc(shortTxt(matchRight(q, o), matchRightImg(q, o)))}</option>`).join("")}</select>
-        ${it.checked && r !== i ? `<span class="truth">Đáp án: ${L(i)}. ${esc(shortTxt(q.right[i], q.rightImgs?.[i]))}</span>` : ""}</div></div>`;
+      return `<div class="tf ${rc}"><span class="pl">${i + 1}.</span><span class="txt">${esc(l)}</span>
+        <div class="ctl" style="display:block"><select data-change="match" data-i="${i}" ${dis} aria-label="Ghép với ý ${i + 1}"><option value="">Chọn ý ghép…</option>${it.order.map(o => `<option value="${o}" ${r === o ? "selected" : ""}>${esc(matchRight(q, o))}</option>`).join("")}</select>
+        ${it.checked && r !== i ? `<span class="truth">Đáp án: ${esc(q.right[i])}</span>` : ""}</div></div>`;
     }).join("");
   } else if (q.type === "essay") {
     body = `<textarea class="essay" data-input="essay" placeholder="Em nhập bài làm ở đây" aria-label="Bài làm" ${dis}>${esc(it.resp)}</textarea>
@@ -591,9 +579,8 @@ function renderQuiz(v) {
     let ans = "";
     if (q.type === "mc") ans = `Đáp án: ${L_UP[it.order.indexOf(q.answer)]}. ${esc(optLabel(q, q.answer))}`;
     if (q.type === "sa") ans = `Đáp án: ${q.answers.map(esc).join(" hoặc ")}`;
-    const ei = imgTag(q.explainImg, "expimg", true);
-    if (q.type === "essay") fb = `<div class="fb"><div class="verdict">Đã lưu bài làm</div>${q.explain || ei ? `<p><b>Gợi ý đáp án:</b>${q.explain ? "\n" + esc(q.explain) : ""}</p>${ei}` : ""}</div>`;
-    else fb = `<div class="fb ${st}"><div class="verdict">${verdict}</div>${ans && st !== "ok" ? `<p>${ans}</p>${q.type === "mc" ? imgTag(q.optImgs?.[q.answer], "oimg", true) : ""}` : ""}${q.explain ? `<p>${esc(q.explain)}</p>` : ""}${ei}</div>`;
+    if (q.type === "essay") fb = `<div class="fb"><div class="verdict">Đã lưu bài làm</div>${q.explain ? `<p><b>Gợi ý đáp án:</b>\n${esc(q.explain)}</p>` : ""}</div>`;
+    else fb = `<div class="fb ${st}"><div class="verdict">${verdict}</div>${ans && st !== "ok" ? `<p>${ans}</p>` : ""}${q.explain ? `<p>${esc(q.explain)}</p>` : ""}</div>`;
   }
   const last = S.idx === n - 1;
   let main;
@@ -673,13 +660,13 @@ function renderResult(v) {
     const q = it.q; let mine, ans;
     if (q.type === "mc") { mine = it.resp === null ? "(bỏ trống)" : `${L_UP[it.resp]}. ${optLabel(q, it.order[it.resp])}`; ans = `${L_UP[it.order.indexOf(q.answer)]}. ${optLabel(q, q.answer)}`; }
     else if (q.type === "tf") { mine = it.order.map((o, p) => `${L_LO[p]}) ${it.resp[p] === null ? "–" : it.resp[p] ? "Đúng" : "Sai"}`).join("   "); ans = it.order.map((o, p) => `${L_LO[p]}) ${q.items[o].ok ? "Đúng" : "Sai"}`).join("   "); }
-    else if (q.type === "match") { const lt = i => shortTxt(l0(q, i), q.leftImgs?.[i]); mine = q.left.map((l, i) => `${i + 1}. ${lt(i)} → ${it.resp[i] === null ? "–" : shortTxt(matchRight(q, it.resp[i]), matchRightImg(q, it.resp[i]))}`).join("\n"); ans = q.left.map((l, i) => `${i + 1}. ${lt(i)} → ${shortTxt(q.right[i], q.rightImgs?.[i])}`).join("\n"); }
+    else if (q.type === "match") { mine = q.left.map((l, i) => `${i + 1}. ${l} → ${it.resp[i] === null ? "–" : matchRight(q, it.resp[i])}`).join("\n"); ans = q.left.map((l, i) => `${i + 1}. ${l} → ${q.right[i]}`).join("\n"); }
     else { mine = String(it.resp).trim() || "(bỏ trống)"; ans = q.answers.join(" hoặc "); }
     return `<details class="rv"><summary>Câu ${S.items.indexOf(it) + 1}: ${esc(q.stem.split("\n")[0])}</summary>${imgTag(q.img, "qimg", true)}
-      <p><b>Em chọn:</b> ${esc(mine)}</p><p style="color:var(--ok)"><b>Đáp án:</b> ${esc(ans)}</p>${q.type === "mc" ? imgTag(q.optImgs?.[q.answer], "oimg", true) : ""}${q.explain ? `<p>${esc(q.explain)}</p>` : ""}${imgTag(q.explainImg, "expimg", true)}</details>`;
+      <p><b>Em chọn:</b> ${esc(mine)}</p><p style="color:var(--ok)"><b>Đáp án:</b> ${esc(ans)}</p>${q.explain ? `<p>${esc(q.explain)}</p>` : ""}</details>`;
   }).join("");
   const essHtml = essays.map(it => `<details class="rv"><summary>Câu ${S.items.indexOf(it) + 1}: ${esc(it.q.stem.split("\n")[0])}</summary>${imgTag(it.q.img, "qimg", true)}
-      <p><b>Bài làm của em:</b>\n${esc(String(it.resp).trim() || "(bỏ trống)")}</p>${showReview && (it.q.explain || it.q.explainImg) ? `<p style="color:var(--ok)"><b>Gợi ý đáp án:</b>${it.q.explain ? "\n" + esc(it.q.explain) : ""}</p>${imgTag(it.q.explainImg, "expimg", true)}` : ""}</details>`).join("");
+      <p><b>Bài làm của em:</b>\n${esc(String(it.resp).trim() || "(bỏ trống)")}</p>${showReview && it.q.explain ? `<p style="color:var(--ok)"><b>Gợi ý đáp án:</b>\n${esc(it.q.explain)}</p>` : ""}</details>`).join("");
   const sendMsg = { sending: "Đang gửi điểm cho giáo viên…", ok: "Đã gửi điểm cho giáo viên.", fail: "Chưa gửi được điểm vì mất mạng. Điểm đã lưu trên máy, sẽ tự gửi khi em mở lại trang lúc có mạng, hoặc bấm Gửi lại." }[S.sendState] || "";
   const done = a ? getDone()[a.id] || 0 : 0;
   const canRedo = a && aStatus(a).k === "open" && (!a.maxAttempts || done < a.maxAttempts || PREVIEW);
@@ -719,10 +706,10 @@ function renderGV() {
     let a;
     if (q.type === "mc") a = `Đáp án: ${L_UP[q.answer]}. ${optLabel(q, q.answer)}`;
     else if (q.type === "tf") a = q.items.map((x, i) => `${L_LO[i]}) ${x.ok ? "Đ" : "S"}`).join("  ");
-    else if (q.type === "match") a = q.left.map((l, i) => `${shortTxt(l, q.leftImgs?.[i])} → ${shortTxt(q.right[i], q.rightImgs?.[i])}`).join("; ");
+    else if (q.type === "match") a = q.left.map((l, i) => `${l} → ${q.right[i]}`).join("; ");
     else if (q.type === "essay") a = q.explain ? "Gợi ý: " + q.explain : "Chưa có gợi ý đáp án";
     else a = `Đáp án: ${q.answers.join(" | ")}`;
-    const hasImg = qHasImg(q);
+    const hasImg = q.img || q.optImgs?.some(Boolean);
     const fk = fold([q.stem, ...(q.options || []), ...(q.items || []).map(i => i.text), ...(q.answers || []), ...(q.left || []), ...(q.right || [])].join(" "));
     return `<div class="qi" data-k="${esc(fk)}" ${G.search && !fk.includes(fold(G.search)) ? "hidden" : ""}><span class="badge">${TYPE_NAME[q.type]}</span>${hasImg ? '<span class="badge">Có hình</span>' : ""}${G.topic === "all" ? `<span class="badge">${esc(topicById(q.topicId)?.ten || "Chưa có chủ đề")}</span>` : ""}
       <div class="s">${esc(q.stem)}</div><div class="a">${esc(a)}</div>
@@ -740,7 +727,7 @@ function renderGV() {
     <section class="card">
       <div class="qhead"><h2 style="margin:0">${esc(tName)} <small>${list.length} câu</small></h2>
         <input type="search" data-input="qsearch" value="${esc(G.search)}" placeholder="Tìm câu hỏi…" aria-label="Tìm câu hỏi" style="flex:1 1 180px;min-height:40px;width:auto;border:1px solid var(--line);background:var(--paper);border-radius:8px;padding:8px 12px">
-        <div class="btns"><button class="btn primary" data-act="newQ">Thêm câu</button><button class="btn" data-act="openPaste">Dán nhiều câu</button><button class="btn" data-act="openPaste" data-guide="1">Cấu trúc mẫu</button><label class="btn" title="Chọn file tải từ game Đấu trường ôn tập (nút Tải file cho trang Ôn tập)">Nhập từ Đấu trường<input type="file" accept=".json,application/json" data-change="mergeJSON" hidden></label></div></div>
+        <div class="btns"><button class="btn primary" data-act="newQ">Thêm câu</button><button class="btn" data-act="openPaste">Dán nhiều câu</button><button class="btn" data-act="openPaste" data-guide="1">Cấu trúc mẫu</button></div></div>
       ${qs || `<div class="empty"><p>${bank.topics.length ? "Chưa có câu hỏi ở đây. Bấm Thêm câu hoặc Dán nhiều câu." : "Tạo một chủ đề ở bên trái trước, rồi thêm câu hỏi vào chủ đề đó."}</p></div>`}
     </section></div>`;
 }
@@ -753,9 +740,9 @@ function defaultTopic() { return G.topic !== "all" && topicById(G.topic) ? G.top
 function toDraft(q) {
   const opts = (q?.options || []).slice(); while (opts.length < 4) opts.push("");
   const oimgs = opts.map((_, i) => q?.optImgs?.[i] || "");
-  const its = (q?.items || []).map(x => ({ img: "", ...x })); while (its.length < 4) its.push({ text: "", ok: true, img: "" });
+  const its = (q?.items || []).map(x => ({ ...x })); while (its.length < 4) its.push({ text: "", ok: true });
   return { id: q?.id || uid(), topicId: q?.topicId || defaultTopic(), type: q?.type || "mc", stem: q?.stem || "", img: q?.img || "", options: opts, optImgs: oimgs, answer: q?.answer ?? 0, items: its, saText: (q?.answers || []).join(" | "), explain: q?.explain || "", fixed: !!q?.fixed, isNew: !q,
-    pairs: q?.left ? q.left.map((l, i) => ({ l, r: q.right[i], li: q.leftImgs?.[i] || "", ri: q.rightImgs?.[i] || "" })) : [0, 1, 2, 3].map(() => ({ l: "", r: "", li: "", ri: "" })), extraText: (q?.extra || []).join("\n"), explainImg: q?.explainImg || "" };
+    pairs: q?.left ? q.left.map((l, i) => ({ l, r: q.right[i] })) : [0, 1, 2, 3].map(() => ({ l: "", r: "" })), extraText: (q?.extra || []).join("\n") };
 }
 function fromDraft(d) {
   const stem = d.stem.trim();
@@ -763,7 +750,6 @@ function fromDraft(d) {
   if (!stem && !d.img) throw "Nhập nội dung câu hỏi.";
   const q = { id: d.id, topicId: d.topicId, type: d.type, stem, explain: d.explain.trim() };
   if (d.img) q.img = d.img;
-  if (d.explainImg) q.explainImg = d.explainImg;
   if (d.type === "mc") {
     const keep = d.options.map((t, i) => ({ t: t.trim(), img: d.optImgs[i] || "", i })).filter(o => o.t || o.img);
     if (keep.length < 2) throw "Cần ít nhất 2 phương án.";
@@ -773,16 +759,14 @@ function fromDraft(d) {
     if (keep.some(o => o.img)) q.optImgs = keep.map(o => o.img);
     if (d.fixed) q.fixed = true;
   } else if (d.type === "tf") {
-    const its = d.items.filter(x => x.text.trim() || x.img).map(x => Object.assign({ text: x.text.trim(), ok: x.ok }, x.img ? { img: x.img } : {}));
+    const its = d.items.filter(x => x.text.trim()).map(x => ({ text: x.text.trim(), ok: x.ok }));
     if (its.length < 2) throw "Cần ít nhất 2 ý.";
     q.items = its;
   } else if (d.type === "match") {
-    const ps = d.pairs.map(x => ({ l: x.l.trim(), r: x.r.trim(), li: x.li || "", ri: x.ri || "" })).filter(x => x.l || x.r || x.li || x.ri);
-    if (ps.some(x => !(x.l || x.li) || !(x.r || x.ri))) throw "Có dòng nối mới điền một bên. Điền đủ cả hai cột (chữ hoặc ảnh) hoặc xóa trống cả dòng.";
+    const ps = d.pairs.map(x => ({ l: x.l.trim(), r: x.r.trim() })).filter(x => x.l || x.r);
+    if (ps.some(x => !x.l || !x.r)) throw "Có dòng nối mới điền một bên. Điền đủ cả hai cột hoặc xóa trống cả dòng.";
     if (ps.length < 2) throw "Cần ít nhất 2 cặp nối.";
     q.left = ps.map(x => x.l); q.right = ps.map(x => x.r);
-    if (ps.some(x => x.li)) q.leftImgs = ps.map(x => x.li);
-    if (ps.some(x => x.ri)) q.rightImgs = ps.map(x => x.ri);
     const ex = d.extraText.split("\n").map(x => x.trim()).filter(Boolean);
     if (ex.length) q.extra = ex;
   } else if (d.type === "essay") {
@@ -794,49 +778,32 @@ function fromDraft(d) {
   }
   return q;
 }
-/* Ô ảnh dùng chung: stem, exp, opt:i, tf:i, L:i, R:i */
-function slotGet(d, slot) {
-  const [k, i] = slot.split(":");
-  return k === "stem" ? d.img : k === "exp" ? d.explainImg : k === "opt" ? d.optImgs[+i] : k === "tf" ? d.items[+i]?.img : k === "L" ? d.pairs[+i]?.li : k === "R" ? d.pairs[+i]?.ri : "";
-}
-function slotSet(d, slot, v) {
-  const [k, i] = slot.split(":");
-  if (k === "stem") d.img = v; else if (k === "exp") d.explainImg = v; else if (k === "opt") d.optImgs[+i] = v;
-  else if (k === "tf") d.items[+i].img = v; else if (k === "L") d.pairs[+i].li = v; else if (k === "R") d.pairs[+i].ri = v;
-}
-const imgBtn = (slot, has) => `<label class="ibtn ${has ? "has" : ""}" title="Chèn ảnh">${has ? "Đổi ảnh" : "Ảnh"}<input type="file" accept="image/*" hidden data-change="img" data-slot="${slot}"></label>`;
-const imgThumb = (slot, src, indent) => src ? `<div class="imgrow" style="${indent ? "margin:-2px 0 8px 32px" : "margin:0 0 8px"}"><img class="thumb" src="${esc(src)}" alt=""><button class="btn sm danger" data-act="rmSlot" data-slot="${slot}">Bỏ ảnh</button></div>` : "";
 function renderEditor(err) {
   const d = G.draft;
   let body = "";
-  if (d.type === "mc") body = d.options.map((o, i) => `<div class="erow"><button class="pick ${d.answer === i ? "on" : ""}" data-act="setMcAns" data-i="${i}" aria-label="Chọn ${L_UP[i]} là đáp án đúng">${L_UP[i]}</button><input data-input="opt" data-i="${i}" data-slot="opt:${i}" value="${esc(o)}" placeholder="Phương án ${L_UP[i]}">
-      ${imgBtn("opt:" + i, d.optImgs[i])}</div>
-      ${d.optImgs[i] ? `<div class="othumb imgrow"><img class="thumb" src="${esc(d.optImgs[i])}" alt=""><button class="btn sm danger" data-act="rmSlot" data-slot="opt:${i}">Bỏ ảnh</button></div>` : ""}`).join("") +
+  if (d.type === "mc") body = d.options.map((o, i) => `<div class="erow"><button class="pick ${d.answer === i ? "on" : ""}" data-act="setMcAns" data-i="${i}" aria-label="Chọn ${L_UP[i]} là đáp án đúng">${L_UP[i]}</button><input data-input="opt" data-i="${i}" value="${esc(o)}" placeholder="Phương án ${L_UP[i]}">
+      <label class="ibtn ${d.optImgs[i] ? "has" : ""}">${d.optImgs[i] ? "Đổi ảnh" : "Ảnh"}<input type="file" accept="image/*" hidden data-change="imgOpt" data-i="${i}"></label></div>
+      ${d.optImgs[i] ? `<div class="othumb imgrow"><img class="thumb" src="${esc(d.optImgs[i])}" alt=""><button class="btn sm danger" data-act="rmOptImg" data-i="${i}">Bỏ ảnh</button></div>` : ""}`).join("") +
       `<p class="hint">Bấm vào chữ cái để chọn đáp án đúng (đang chọn ${L_UP[d.answer]}). Phương án có thể là chữ, ảnh hoặc cả hai.</p>
       <label class="check"><input type="checkbox" data-change="draftFixed" ${d.fixed ? "checked" : ""}><span>Giữ nguyên thứ tự A, B, C, D khi học sinh làm</span></label>
       <p class="hint">App tự giữ thứ tự khi có phương án kiểu “Tất cả đều đúng”, “Cả A và B”. Đánh dấu ô này cho các trường hợp khác cần giữ thứ tự.</p>`;
-  else if (d.type === "tf") body = d.items.map((x, i) => `<div class="erow"><span class="pl">${L_LO[i]})</span><input data-input="tfText" data-i="${i}" data-slot="tf:${i}" value="${esc(x.text)}" placeholder="Ý ${L_LO[i]}">${imgBtn("tf:" + i, x.img)}<button class="okbtn ${x.ok ? "t" : "f"}" data-act="setTfOk" data-i="${i}">${x.ok ? "Đúng" : "Sai"}</button></div>${imgThumb("tf:" + i, x.img, true)}`).join("") +
-      `<button class="btn sm" data-act="addTf">Thêm ý</button><p class="hint">Bấm Đúng/Sai để đổi đáp án của từng ý. Mỗi ý có thể là chữ, ảnh hoặc cả hai. Ý để trống sẽ bị bỏ qua.</p>`;
-  else if (d.type === "match") body = d.pairs.map((x, i) => `<div class="pairbox"><div class="erow"><span class="pl">${i + 1}.</span><input data-input="pairL" data-i="${i}" data-slot="L:${i}" value="${esc(x.l)}" placeholder="Cột trái" aria-label="Cột trái dòng ${i + 1}">${imgBtn("L:" + i, x.li)}</div>${imgThumb("L:" + i, x.li, true)}
-      <div class="erow"><span class="pl arrow" aria-hidden="true">→</span><input data-input="pairR" data-i="${i}" data-slot="R:${i}" value="${esc(x.r)}" placeholder="Ý ghép đúng" aria-label="Cột phải dòng ${i + 1}">${imgBtn("R:" + i, x.ri)}</div>${imgThumb("R:" + i, x.ri, true)}</div>`).join("") +
+  else if (d.type === "tf") body = d.items.map((x, i) => `<div class="erow"><span class="pl">${L_LO[i]})</span><input data-input="tfText" data-i="${i}" value="${esc(x.text)}" placeholder="Ý ${L_LO[i]}"><button class="okbtn ${x.ok ? "t" : "f"}" data-act="setTfOk" data-i="${i}">${x.ok ? "Đúng" : "Sai"}</button></div>`).join("") + `<p class="hint">Bấm Đúng/Sai để đổi đáp án của từng ý. Ý để trống sẽ bị bỏ qua.</p>`;
+  else if (d.type === "match") body = d.pairs.map((x, i) => `<div class="erow"><span class="pl">${i + 1}.</span><input data-input="pairL" data-i="${i}" value="${esc(x.l)}" placeholder="Cột trái" aria-label="Cột trái dòng ${i + 1}"><span class="arrow" aria-hidden="true">→</span><input data-input="pairR" data-i="${i}" value="${esc(x.r)}" placeholder="Ý ghép đúng" aria-label="Cột phải dòng ${i + 1}"></div>`).join("") +
       `<button class="btn sm" data-act="addPair">Thêm dòng</button>
       <label class="f" for="dExtra">Ý nhiễu thêm vào cột phải (không bắt buộc, mỗi dòng một ý)</label><textarea id="dExtra" data-input="draft" data-k="extraText" style="min-height:60px">${esc(d.extraText)}</textarea>
-      <p class="hint">Mỗi ý ở cả hai cột có thể là chữ, ảnh hoặc cả hai. Học sinh thấy cột phải đánh chữ A, B, C… (đã xáo trộn) rồi chọn chữ cái để ghép với từng ý cột trái.</p>`;
+      <p class="hint">Học sinh chọn ý ở cột phải để ghép với từng ý ở cột trái. Cột phải được xáo trộn. Dòng để trống sẽ bị bỏ qua.</p>`;
   else if (d.type === "essay") body = "";
   else body = `<input data-input="draft" data-k="saText" value="${esc(d.saText)}" placeholder="VD: 1642"><p class="hint">Nhiều cách viết đều đúng thì ngăn bằng dấu |, ví dụ: 0,5 | 1/2. Không phân biệt chữ hoa, chữ thường.</p>`;
   openOv(`<h2>${d.isNew ? "Thêm câu hỏi" : "Sửa câu hỏi"}</h2>
     <div class="btns" style="margin-top:10px">${[...new Set([...enabledTypes(), d.type])].map(k => `<button class="seg ${d.type === k ? "on" : ""}" data-act="setType" data-t="${k}">${TYPE_NAME[k]}</button>`).join("")}</div>
     <label class="f" for="dTopic">Chủ đề</label><select id="dTopic" data-change="draftTopic">${topicOptions(d.topicId)}</select>
-    <label class="f" for="dStem">Nội dung câu hỏi</label><textarea id="dStem" data-input="draft" data-k="stem" data-slot="stem">${esc(d.stem)}</textarea>
+    <label class="f" for="dStem">Nội dung câu hỏi</label><textarea id="dStem" data-input="draft" data-k="stem">${esc(d.stem)}</textarea>
     <div class="imgrow">${d.img ? `<img class="thumb" src="${esc(d.img)}" alt="Ảnh câu hỏi">` : ""}
-      <label class="btn sm">${d.img ? "Đổi ảnh" : "Chèn ảnh vào câu hỏi"}<input type="file" accept="image/*" hidden data-change="img" data-slot="stem"></label>
-      ${d.img ? '<button class="btn sm danger" data-act="rmSlot" data-slot="stem">Bỏ ảnh</button>' : ""}</div>
-    <p class="hint">Trên máy tính có thể chụp màn hình rồi bấm Ctrl+V để dán ảnh: đang gõ ở ô nào thì ảnh vào ô đó (câu hỏi, phương án, ý Đúng/Sai, ô nối cột, giải thích).</p>
+      <label class="btn sm">${d.img ? "Đổi ảnh" : "Chèn ảnh vào câu hỏi"}<input type="file" accept="image/*" hidden data-change="imgStem"></label>
+      ${d.img ? '<button class="btn sm danger" data-act="rmImg">Bỏ ảnh</button>' : ""}</div>
+    <p class="hint">Trên máy tính có thể chụp màn hình rồi bấm Ctrl+V để dán ảnh. Đang gõ ở ô phương án nào thì ảnh vào phương án đó.</p>
     ${body ? `<label class="f">${{ mc: "Các phương án", tf: "Các ý", match: "Các cặp nối (cột trái → ý ghép đúng)", sa: "Đáp án" }[d.type]}</label>${body}` : ""}
-    <label class="f" for="dExp">${d.type === "essay" ? "Gợi ý đáp án / hướng dẫn chấm (hiện cho HS sau khi làm, không bắt buộc)" : "Giải thích (hiện sau khi HS trả lời, không bắt buộc)"}</label><textarea id="dExp" data-input="draft" data-k="explain" data-slot="exp" style="min-height:70px">${esc(d.explain)}</textarea>
-    <div class="imgrow">${d.explainImg ? `<img class="thumb" src="${esc(d.explainImg)}" alt="Ảnh giải thích">` : ""}
-      <label class="btn sm">${d.explainImg ? "Đổi ảnh" : (d.type === "essay" ? "Chèn ảnh đáp án" : "Chèn ảnh vào giải thích")}<input type="file" accept="image/*" hidden data-change="img" data-slot="exp"></label>
-      ${d.explainImg ? '<button class="btn sm danger" data-act="rmSlot" data-slot="exp">Bỏ ảnh</button>' : ""}</div>
+    <label class="f" for="dExp">${d.type === "essay" ? "Gợi ý đáp án / hướng dẫn chấm (hiện cho HS sau khi làm, không bắt buộc)" : "Giải thích (hiện sau khi HS trả lời, không bắt buộc)"}</label><textarea id="dExp" data-input="draft" data-k="explain" style="min-height:70px">${esc(d.explain)}</textarea>
     ${err ? `<p class="err">${esc(err)}</p>` : ""}
     <div class="foot"><button class="btn" data-act="closeOv">Hủy</button><button class="btn primary" data-act="saveQ">Lưu câu hỏi</button></div>`);
 }
@@ -1089,29 +1056,10 @@ function mergeData(d) {
   save();
   return `Đã thêm ${nq} câu hỏi${same ? ` (bỏ qua ${same} câu đã có)` : ""}, ${nt} chủ đề mới, ${na} bài giao.`;
 }
-/* Nhận cả file bộ câu hỏi gốc của game Đấu trường ôn tập (thư mục DuLieu/BoCauHoi) */
-const ANH_RE = /\[(?:ảnh|anh)\s*(\d+)\]/gi;
-function fromGame(g) {
-  const anh = g.anh || {}, tid = uid();
-  const tach = s => { const imgs = []; const t = String(s || "").replace(ANH_RE, (k, n) => { if (anh[n]) imgs.push(anh[n]); return ""; }).replace(/[ \t]+\n/g, "\n").trim(); return { t, imgs }; };
-  const questions = [];
-  g.cau_hoi.forEach(c => {
-    const st = tach(c.q), q = { id: uid(), topicId: tid, stem: st.t, explain: "" };
-    if (st.imgs[0]) q.img = st.imgs[0];
-    if (!q.stem && !q.img) return;
-    if (c.type === "mc") {
-      const ops = (c.opts || []).map(tach);
-      q.type = "mc"; q.options = ops.map(o => o.t.replace(/\n+/g, " ")); q.answer = c.ans;
-      if (ops.some(o => o.imgs.length)) q.optImgs = ops.map(o => o.imgs[0] || "");
-    } else { q.type = "sa"; q.answers = (c.ans || []).slice(); }
-    questions.push(q);
-  });
-  return { kind: "bo-de", topics: [{ id: tid, khoi: "", chuong: "", ten: g.ten || "Từ Đấu trường ôn tập" }], questions, assignments: [] };
-}
 function readJSONFile(file, cb) {
   if (!file) return;
   const r = new FileReader();
-  r.onload = () => { let d = parseJSON(r.result); if (d && Array.isArray(d.cau_hoi)) d = fromGame(d); if (!d || !Array.isArray(d.questions)) { toast("File không đúng định dạng (cần file .json do app này hoặc game Đấu trường tạo)."); return; } cb(d); };
+  r.onload = () => { const d = parseJSON(r.result); if (!d || !Array.isArray(d.questions)) { toast("File không đúng định dạng (cần file .json do app này tạo)."); return; } cb(d); };
   r.readAsText(file);
 }
 
@@ -1455,12 +1403,10 @@ const ACT = {
   delQ: el => { if (!confirm("Xóa câu hỏi này?")) return; bank.questions = bank.questions.filter(q => q.id !== el.dataset.id); save(); renderGV(); },
   setType: el => { G.draft.type = el.dataset.t; renderEditor(); },
   setMcAns: el => { G.draft.answer = +el.dataset.i; renderEditor(); },
-  addPair: () => { G.draft.pairs.push({ l: "", r: "", li: "", ri: "" }); renderEditor(); },
+  addPair: () => { G.draft.pairs.push({ l: "", r: "" }); renderEditor(); },
   setTfOk: el => { const x = G.draft.items[+el.dataset.i]; x.ok = !x.ok; renderEditor(); },
   rmImg: () => { G.draft.img = ""; renderEditor(); },
   rmOptImg: el => { G.draft.optImgs[+el.dataset.i] = ""; renderEditor(); },
-  rmSlot: el => { slotSet(G.draft, el.dataset.slot, ""); renderEditor(); },
-  addTf: () => { if (G.draft.items.length >= 6) { toast("Tối đa 6 ý."); return; } G.draft.items.push({ text: "", ok: true, img: "" }); renderEditor(); },
   saveQ: () => {
     let q; try { q = fromDraft(G.draft); } catch (e) { renderEditor(String(e)); return; }
     const i = bank.questions.findIndex(x => x.id === q.id);
@@ -1545,10 +1491,9 @@ document.addEventListener("click", e => {
   if (!el || el.disabled) return;
   const f = ACT[el.dataset.act]; if (f) { e.preventDefault(); f(el, e); }
 });
-async function setImage(file, slot) {
+async function setImage(file, i) {
   if (!G.draft) return;
-  if (typeof slot === "number") slot = "opt:" + slot;
-  try { const data = await compressImage(file); slotSet(G.draft, slot || "stem", data); renderEditor(); toast("Đã chèn ảnh."); }
+  try { const data = await compressImage(file); if (i === undefined) G.draft.img = data; else G.draft.optImgs[i] = data; renderEditor(); toast("Đã chèn ảnh."); }
   catch (e) { toast(String(e)); }
 }
 document.addEventListener("change", e => {
@@ -1562,7 +1507,8 @@ document.addEventListener("change", e => {
   else if (k === "draftTopic") G.draft.topicId = el.value;
   else if (k === "pasteTopic") { G.pasteTopic = el.value; if (G.parsed) renderPaste(); }
   else if (k === "draftFixed") G.draft.fixed = el.checked;
-  else if (k === "img") { setImage(el.files[0], el.dataset.slot); el.value = ""; }
+  else if (k === "imgStem") setImage(el.files[0]);
+  else if (k === "imgOpt") setImage(el.files[0], +el.dataset.i);
   else if (k === "adTopic") { const ids = G.adraft.topicIds; el.checked ? ids.push(el.value) : ids.splice(ids.indexOf(el.value), 1); const n = bank.questions.filter(q => ids.includes(q.topicId)).length; const p = $("#aPool"); if (p) p.textContent = `Đã chọn ${n} câu trong ngân hàng.`; }
   else if (k === "adFlag") G.adraft[el.dataset.k] = el.checked;
   else if (k === "metaFree") { bank.meta.freePractice = el.checked; save(); }
@@ -1604,7 +1550,7 @@ document.addEventListener("paste", e => {
   const item = [...(e.clipboardData?.items || [])].find(i => i.type.startsWith("image/"));
   if (!item) return;
   e.preventDefault();
-  setImage(item.getAsFile(), e.target?.dataset?.slot || "stem");
+  const t = e.target; setImage(item.getAsFile(), t?.dataset?.input === "opt" ? +t.dataset.i : undefined);
 });
 document.addEventListener("keydown", e => {
   if (e.key === "Escape" && !$("#ov").hidden) closeOv();
