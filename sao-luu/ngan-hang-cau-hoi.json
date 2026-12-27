@@ -5,7 +5,7 @@
   "sheetUrl": "https://script.google.com/macros/s/AKfycbx_4knkUfMQaPJxaCzUd2BiQzjOvbwEZg3xj30L2H5MK9Pofi7o8H3DpKwuIr59rj4bRg/exec",
   "siteUrl": "",
   "freePractice": true,
-  "savedAt": 1798036164862,
+  "savedAt": 1798379638192,
   "types": {
    "tf": true,
    "sa": true,
@@ -15,12 +15,6 @@
  },
  "assignments": [],
  "topics": [
-  {
-   "id": "mcw40ctn",
-   "khoi": "",
-   "chuong": "",
-   "ten": "Ôn tập Tin học 9"
-  },
   {
    "id": "hn1riwb8",
    "khoi": "9",
@@ -470,6 +464,563 @@
    "stem": "Nhóm của em được giao nhiệm vụ thực hiện dự án tuyên truyền \"Sử dụng mạng xã hội an toàn và văn minh\" cho học sinh toàn trường. Để chuẩn bị và báo cáo sản phẩm của nhóm, em hãy nêu một số lưu ý khi sử dụng biểu đồ, hình ảnh, video…và lợi ích của chúng khi đính kèm vào sơ đồ tư duy.\nGợi ý trả lời Cần chú ý:\n- Sử dụng đúng công cụ trực quan.\n- Đảm bảo chất lượng dữ liệu.\n- Có thể đính kèm văn bản, hình ảnh, video, trang tính vào sơ đồ tư duy giúp trình bày thông tin đầy đủ và hiệu quả.",
    "explain": "",
    "topicId": "hn1riwb8"
+  },
+  {
+   "id": "0wovtj3q",
+   "type": "mc",
+   "stem": "Ví dụ nào sau đây cho thấy sự phát triển của máy tính đã đem lại thay đổi lớn lao trong lĩnh vực y tế?",
+   "explain": "",
+   "options": [
+    "Bác sĩ chẩn đoán bệnh từ xa và phẫu thuật chính xác nhờ robot.",
+    "Người dân dùng bàn tính gẩy để tính tiền mua hàng ở chợ.",
+    "Học sinh viết bài văn trên giấy bằng bút mực truyền thống.",
+    "Nông dân dùng sức trâu để cày ruộng vào đầu mùa vụ."
+   ],
+   "answer": 0,
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "xc3ixh32",
+   "type": "mc",
+   "stem": "Nhờ có mạng máy tính và điện thoại thông minh, việc giao tiếp của con người ngày nay thay đổi như thế nào?",
+   "explain": "",
+   "options": [
+    "Chỉ liên lạc được qua thư tay gửi bằng đường bưu điện.",
+    "Bắt buộc phải gặp mặt trực tiếp mới có thể trao đổi việc.",
+    "Mất nhiều tuần lễ để chuyển một tin nhắn sang nước khác.",
+    "Kết nối, gọi video trực tuyến mọi lúc mọi nơi trên toàn cầu."
+   ],
+   "answer": 3,
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "2l652fsy",
+   "type": "mc",
+   "stem": "Điểm khác biệt cơ bản của máy tính điện tử thế hệ thứ tư so với thế hệ thứ ba là gì?",
+   "explain": "",
+   "options": [
+    "Sử dụng các đèn điện tử chân không có kích thước rất lớn.",
+    "Sử dụng bộ vi xử lí giúp máy nhỏ gọn và tính toán nhanh hơn.",
+    "Chuyển từ mạch tích hợp sang dùng các bánh răng cơ học.",
+    "Không cần sử dụng điện năng mà chạy hoàn toàn bằng hơi nước."
+   ],
+   "answer": 1,
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "piu8dpee",
+   "type": "mc",
+   "stem": "Vì sao chiếc máy tính ENIAC ra đời năm 1946 lại khó phổ biến đến từng hộ gia đình vào thời điểm đó?",
+   "explain": "",
+   "options": [
+    "Vì máy không thực hiện được các phép tính cộng, trừ cơ bản.",
+    "Vì máy chỉ chạy được các trò chơi giải trí đơn giản.",
+    "Vì màn hình cảm ứng của máy quá nhỏ, khó quan sát chữ.",
+    "Vì máy cồng kềnh nặng hàng chục tấn, tốn điện và rất đắt đỏ."
+   ],
+   "answer": 3,
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "ztr7f0rd",
+   "type": "mc",
+   "stem": "Đặc điểm nào sau đây là đúng về độ tin cậy của thông tin trong môi trường số?",
+   "explain": "",
+   "options": [
+    "Mọi thông tin đăng tải trên mạng xã hội đều chính xác tuyệt đối.",
+    "Chỉ những bài viết có nhiều lượt thích mới là thông tin đúng.",
+    "Thông tin số có độ tin cậy rất khác nhau, cần kiểm chứng kĩ.",
+    "Thông tin trên Internet đều đã được cơ quan nhà nước kiểm duyệt."
+   ],
+   "answer": 2,
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "uvq4bio8",
+   "type": "mc",
+   "stem": "Phát biểu nào sau đây đúng khi nói về tính bản quyền của thông tin số?",
+   "explain": "",
+   "options": [
+    "Mọi tài liệu số trên mạng đều thuộc sở hữu chung, tự do sao chép.",
+    "Chỉ sách giáo khoa giấy mới có bản quyền, tệp tin số thì không.",
+    "Thông tin số có tính bản quyền và được pháp luật bảo vệ.",
+    "Tác phẩm số mất bản quyền ngay sau khi đăng công khai lên mạng."
+   ],
+   "answer": 2,
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "51sw56ap",
+   "type": "mc",
+   "stem": "Để tìm nhanh văn bản quy định mới nhất về Luật An toàn giao thông đường bộ dưới dạng tệp PDF trên Google, em nên dùng từ khoá nào?",
+   "explain": "",
+   "options": [
+    "\"Luật Trật tự an toàn giao thông đường bộ\" filetype:pdf",
+    "\"Tất cả các luật giao thông của Việt Nam từ xưa đến nay\"",
+    "\"Hình ảnh biển báo giao thông đường bộ đẹp nhất\" filetype:jpg",
+    "\"Cách lái xe an toàn trên đường cao tốc\" site:youtube.com"
+   ],
+   "answer": 0,
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "jkaeofes",
+   "type": "mc",
+   "stem": "Khi tìm tài liệu cho bài thuyết trình Lịch sử địa phương, em thấy hai trang web đưa ra hai mốc thời gian khác nhau cho cùng một sự kiện. Em nên xử lí như thế nào?",
+   "explain": "",
+   "options": [
+    "Đối chiếu thông tin trên cổng thông tin chính thống của tỉnh.",
+    "Chọn trang web có giao diện bắt mắt và nhiều quảng cáo hơn.",
+    "Lấy cả hai mốc thời gian ghép lại để bài viết thêm dài.",
+    "Sao chép bài đăng có nhiều bình luận trên mạng xã hội."
+   ],
+   "answer": 0,
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "e1eaumyy",
+   "type": "mc",
+   "stem": "Trong phần mềm bảng tính, sự khác nhau cơ bản giữa địa chỉ tương đối (ví dụ A1) và địa chỉ tuyệt đối (ví dụ $A$1) là gì?",
+   "explain": "",
+   "options": [
+    "Địa chỉ tuyệt đối chỉ dùng được trong hàm tính tổng SUM.",
+    "Địa chỉ tuyệt đối giữ nguyên khi sao chép công thức sang ô khác.",
+    "Địa chỉ tương đối không thể thay đổi khi sao chép sang cột khác.",
+    "Địa chỉ tuyệt đối chỉ cố định tên cột còn tên hàng vẫn thay đổi."
+   ],
+   "answer": 1,
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "ulw1pm86",
+   "type": "mc",
+   "stem": "Tại ô D2 có công thức =B2*C2+$E$1. Nếu sao chép công thức từ ô D2 xuống ô D5 thì công thức tại ô D5 là gì?",
+   "explain": "",
+   "options": [
+    "=B2*C2+$E$1",
+    "=B5*C5+$E$1",
+    "=B5*C5+$E$4",
+    "=E5*F5+$E$1"
+   ],
+   "answer": 1,
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "wqj30djv",
+   "type": "mc",
+   "stem": "Cô giáo chủ nhiệm có bảng điểm tổng kết của 45 học sinh và muốn nhanh chóng hiển thị danh sách chỉ gồm các bạn đạt điểm Trung bình môn Tin học từ 8,0 trở lên. Chức năng nào phù hợp nhất?",
+   "explain": "",
+   "options": [
+    "Vẽ biểu đồ hình tròn cho cột điểm.",
+    "Định dạng màu nền cho toàn bộ bảng.",
+    "Sử dụng công cụ lọc dữ liệu (Filter).",
+    "Sao chép bảng tính sang tệp văn bản."
+   ],
+   "answer": 2,
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "9hydibfa",
+   "type": "mc",
+   "stem": "Bạn Lan có một bảng thống kê số liệu trong tệp văn bản Word và muốn đưa vào trang tính Excel để tính toán. Cách thực hiện nào sau đây đúng và nhanh nhất?",
+   "explain": "",
+   "options": [
+    "Chụp ảnh màn hình bảng ở Word rồi dán ảnh vào ô tính Excel.",
+    "Gõ lại thủ công từng con số từ tệp Word sang từng ô tính Excel.",
+    "Đổi đuôi tệp văn bản từ .docx sang .xlsx rồi mở trực tiếp.",
+    "Chọn bảng ở Word, nhấn Ctrl + C, chọn ô đích ở Excel rồi nhấn Ctrl + V."
+   ],
+   "answer": 3,
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "6zxt320x",
+   "type": "mc",
+   "stem": "Ví dụ nào sau đây thể hiện sự thay đổi lớn lao mà máy tính mang lại cho lĩnh vực giáo dục hiện nay?",
+   "explain": "",
+   "options": [
+    "Học sinh học trực tuyến và tra cứu kho học liệu số mọi nơi.",
+    "Giáo viên viết nội dung bài giảng lên bảng đen bằng phấn trắng.",
+    "Học sinh chép toàn bộ sách giáo khoa vào vở bằng bút chì.",
+    "Nhà trường dùng trống đồng để báo hiệu giờ vào lớp mỗi sáng."
+   ],
+   "answer": 0,
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "m1dazosy",
+   "type": "mc",
+   "stem": "Trong lĩnh vực ngân hàng và thương mại, sự phát triển của máy tính giúp người dân thực hiện điều gì thuận tiện hơn?",
+   "explain": "",
+   "options": [
+    "Phải mang theo nhiều tiền mặt mỗi khi đi mua sắm đường xa.",
+    "Chỉ được rút tiền tại đúng quầy giao dịch nơi mở tài khoản.",
+    "Mất nhiều ngày để chuyển tiền từ tỉnh này sang tỉnh khác.",
+    "Thanh toán không dùng tiền mặt và chuyển khoản chỉ trong vài giây."
+   ],
+   "answer": 3,
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "2gf4jc9u",
+   "type": "mc",
+   "stem": "Đặc điểm công nghệ nào đánh dấu bước chuyển từ máy tính thế hệ thứ nhất sang máy tính thế hệ thứ hai?",
+   "explain": "",
+   "options": [
+    "Thay thế các bánh răng cơ học bằng đèn điện tử chân không.",
+    "Thay thế đèn điện tử chân không bằng bóng bán dẫn nhỏ gọn.",
+    "Thay thế bóng bán dẫn bằng bộ vi xử lí tích hợp hàng tỉ mạch.",
+    "Thay thế mạch tích hợp cỡ lớn bằng các thẻ đục lỗ bằng bìa cứng."
+   ],
+   "answer": 1,
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "ygjrmssc",
+   "type": "mc",
+   "stem": "Phát minh nào của Charles Babbage vào thế kỉ XIX được xem là nền tảng quan trọng cho máy tính điện tử ngày nay?",
+   "explain": "",
+   "options": [
+    "Bàn tính gẩy bằng gỗ giúp thực hiện các phép cộng trừ đơn giản.",
+    "Máy tính cơ học Pascaline chỉ thực hiện được phép cộng và trừ.",
+    "Chiếc điện thoại thông minh đầu tiên có màn hình cảm ứng đa điểm.",
+    "Máy phân tích có thiết kế gồm bộ nhớ, bộ xử lí và thiết bị vào/ra."
+   ],
+   "answer": 3,
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "u8m4qqcc",
+   "type": "mc",
+   "stem": "Đặc điểm nào sau đây nói về tính đa dạng của thông tin trong môi trường số?",
+   "explain": "",
+   "options": [
+    "Thông tin số chỉ tồn tại dưới dạng các con số trong bảng tính.",
+    "Thông tin số chỉ được lưu trữ trên một máy chủ duy nhất toàn cầu.",
+    "Thông tin số gồm nhiều dạng như văn bản, hình ảnh, âm thanh, video.",
+    "Thông tin số chỉ có thể đọc được trên máy tính để bàn cấu hình cao."
+   ],
+   "answer": 2,
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "2j5kqafo",
+   "type": "mc",
+   "stem": "Công cụ nào giúp người dùng khai thác, chuyển đổi và xử lí thông tin số một cách nhanh chóng, hiệu quả?",
+   "explain": "",
+   "options": [
+    "Sổ tay ghi chép bằng giấy và bút bi thông thường.",
+    "Máy tính bỏ túi chỉ có bốn phép tính cộng, trừ, nhân, chia.",
+    "Máy tìm kiếm, phần mềm dịch thuật và các ứng dụng xử lí số.",
+    "Bảng thông báo bằng gỗ đặt ở cổng trường học mỗi tuần."
+   ],
+   "answer": 2,
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "xrvcrbab",
+   "type": "mc",
+   "stem": "Để tìm nhanh bài viết hướng dẫn phòng chống bệnh sốt xuất huyết trên trang web chính thức của Bộ Y tế (moh.gov.vn), em nên nhập từ khoá nào?",
+   "explain": "",
+   "options": [
+    "\"phòng chống sốt xuất huyết\" site:moh.gov.vn",
+    "\"tất cả các loại bệnh truyền nhiễm ở Việt Nam\"",
+    "\"cách nuôi muỗi trong phòng thí nghiệm\" filetype:mp4",
+    "\"tin tức giải trí mới nhất hôm nay\" site:facebook.com"
+   ],
+   "answer": 0,
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "t41554y1",
+   "type": "mc",
+   "stem": "Khi tìm hiểu thông tin về điểm chuẩn tuyển sinh lớp 10 năm nay, em bắt gặp một bài đăng trên mạng xã hội có nội dung giật gân nhưng không ghi nguồn. Em nên làm gì?",
+   "explain": "",
+   "options": [
+    "Truy cập trang thông tin điện tử của Sở Giáo dục và Đào tạo để kiểm tra.",
+    "Chia sẻ ngay bài đăng đó lên nhóm lớp để các bạn cùng biết.",
+    "Tin tưởng hoàn toàn vì bài viết có rất nhiều lượt thích và bình luận.",
+    "Chụp màn hình bài viết và gửi cho gia đình để chuẩn bị hồ sơ."
+   ],
+   "answer": 0,
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "2ztovgt0",
+   "type": "mc",
+   "stem": "Khi viết địa chỉ tuyệt đối của ô tính C4 trong công thức bảng tính, cách viết nào sau đây là đúng?",
+   "explain": "",
+   "options": [
+    "C$4$",
+    "$C$4",
+    "#C#4",
+    "&C&4"
+   ],
+   "answer": 1,
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "aco77bps",
+   "type": "mc",
+   "stem": "Tại ô E3 có công thức =C3*D3-$B$2. Nếu sao chép công thức từ ô E3 sang ô F4 thì công thức tại ô F4 là gì?",
+   "explain": "",
+   "options": [
+    "=C3*D3-$B$2",
+    "=D4*E4-$B$2",
+    "=D4*E4-$C$3",
+    "=C4*D4-$B$3"
+   ],
+   "answer": 1,
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "vt7rm12g",
+   "type": "mc",
+   "stem": "Cửa hàng văn phòng phẩm có bảng theo dõi doanh thu 12 tháng trong năm. Để trực quan hoá xu hướng tăng hoặc giảm doanh thu qua từng tháng, loại biểu đồ nào phù hợp nhất?",
+   "explain": "",
+   "options": [
+    "Biểu đồ hình tròn (Pie chart).",
+    "Công cụ lọc dữ liệu tự động (Filter).",
+    "Biểu đồ đường gấp khúc (Line chart).",
+    "Công cụ sắp xếp theo bảng chữ cái (A-Z)."
+   ],
+   "answer": 2,
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "2mt5qncr",
+   "type": "mc",
+   "stem": "Nhóm bạn Nam đã làm một bảng số liệu thống kê trong bài trình chiếu PowerPoint và muốn chuyển bảng đó sang Excel để tính giá trị trung bình. Cách nào thực hiện đúng?",
+   "explain": "",
+   "options": [
+    "Lưu tệp trình chiếu thành tệp ảnh .png rồi chèn vào Excel.",
+    "Mở tệp trình chiếu bằng phần mềm Paint rồi vẽ lại bảng tính.",
+    "Xoá bảng ở PowerPoint và gõ lại toàn bộ dữ liệu vào Excel.",
+    "Chọn bảng ở PowerPoint, sao chép (Ctrl + C) rồi dán (Ctrl + V) vào Excel."
+   ],
+   "answer": 3,
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "0f3ohyit",
+   "type": "tf",
+   "stem": "Trong giờ học Tin học, nhóm bạn Minh thảo luận về các đặc điểm của thông tin trong môi trường số khi chuẩn bị bài thuyết trình nhóm. Sau đây là các nhận định của nhóm bạn Minh:",
+   "explain": "",
+   "items": [
+    {
+     "text": "Thông tin số chỉ tồn tại ở dạng văn bản chữ viết, không bao gồm hình ảnh hay âm thanh.",
+     "ok": false
+    },
+    {
+     "text": "Thông tin số được thu thập ngày càng nhanh, nhiều và lưu trữ với dung lượng khổng lồ.",
+     "ok": true
+    },
+    {
+     "text": "Người dùng có thể tự do sao chép mọi bài viết trên Internet mà không cần quan tâm đến bản quyền.",
+     "ok": false
+    },
+    {
+     "text": "Thông tin trong môi trường số có thể được tìm kiếm, chuyển đổi và truyền đi nhanh chóng nhờ các công cụ số.",
+     "ok": true
+    }
+   ],
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "6yahijnh",
+   "type": "tf",
+   "stem": "Gia đình bạn An dự định đi du lịch Đà Lạt trong 3 ngày vào dịp nghỉ lễ. Bạn An đã tìm kiếm thông tin trên mạng về dự báo thời tiết, giá vé tham quan và đánh giá các quán ăn địa phương. Sau đây là các nhận định về lợi ích của thông tin bạn An tìm được:",
+   "explain": "",
+   "items": [
+    {
+     "text": "Thông tin dự báo thời tiết chỉ mang tính tham khảo cho vui, không giúp ích gì cho việc chuẩn bị trang phục.",
+     "ok": false
+    },
+    {
+     "text": "Biết trước giá vé và giờ mở cửa các điểm tham quan giúp gia đình chủ động sắp xếp lịch trình và dự trù kinh phí.",
+     "ok": true
+    },
+    {
+     "text": "Tham khảo nhiều đánh giá khách quan từ khách du lịch trước đó giúp gia đình chọn được nơi ăn uống uy tín, hợp khẩu vị.",
+     "ok": true
+    },
+    {
+     "text": "Càng tìm được nhiều thông tin từ các nguồn chưa kiểm chứng thì quyết định của gia đình càng chính xác.",
+     "ok": false
+    }
+   ],
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "40dic4po",
+   "type": "tf",
+   "stem": "Bạn Hùng lập bảng tính theo dõi tiền bán hàng của lớp trong hội chợ xuân. Tại ô B1 chứa mức thuế suất chung là 5%. Ở bảng doanh thu, cột C ghi Tiền hàng (từ C4 đến C10), cột D tính Tiền thuế với công thức tại ô D4 là =C4*$B$1. Sau đây là các nhận định về công thức này:",
+   "explain": "",
+   "items": [
+    {
+     "text": "Trong công thức tại ô D4, C4 là địa chỉ tương đối còn $B$1 là địa chỉ tuyệt đối.",
+     "ok": true
+    },
+    {
+     "text": "Khi sao chép công thức từ ô D4 xuống ô D5, địa chỉ $B$1 sẽ tự động thay đổi thành $B$2.",
+     "ok": false
+    },
+    {
+     "text": "Nếu viết công thức ở ô D4 là =C4*B1 rồi sao chép xuống ô D5 thì kết quả tính thuế vẫn luôn chính xác.",
+     "ok": false
+    },
+    {
+     "text": "Khi sao chép công thức =C4*$B$1 từ ô D4 xuống ô D6, công thức tại ô D6 sẽ trở thành =C6*$B$1.",
+     "ok": true
+    }
+   ],
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "74vjyk42",
+   "type": "tf",
+   "stem": "Lớp 8A tổ chức khảo sát môn thể thao yêu thích của 40 học sinh và ghi tạm số liệu vào một bảng trong tệp soạn thảo văn bản. Lớp trưởng muốn đưa dữ liệu này sang phần mềm bảng tính để xử lí và báo cáo trước lớp. Sau đây là các nhận định về cách thực hiện của lớp trưởng:",
+   "explain": "",
+   "items": [
+    {
+     "text": "Để nhanh chóng biết môn thể thao nào có số bạn lựa chọn từ cao xuống thấp, lớp trưởng nên dùng chức năng sắp xếp dữ liệu.",
+     "ok": true
+    },
+    {
+     "text": "Không thể sao chép trực tiếp bảng số liệu từ tệp văn bản sang trang tính mà bắt buộc phải nhập lại từng ô.",
+     "ok": false
+    },
+    {
+     "text": "Lớp trưởng có thể dùng hàm SUM để tính tổng số lượt bình chọn và dùng hàm tính tỉ lệ phần trăm cho từng môn.",
+     "ok": true
+    },
+    {
+     "text": "Để so sánh tỉ lệ phần trăm học sinh yêu thích từng môn thể thao một cách trực quan nhất, nên chọn biểu đồ đường gấp khúc.",
+     "ok": false
+    }
+   ],
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "ks9ocq44",
+   "type": "tf",
+   "stem": "Trong buổi sinh hoạt câu lạc bộ Tin học, bạn Hà tìm hiểu về đặc điểm lưu trữ và bản quyền của thông tin trong môi trường số. Sau đây là các nhận định của bạn Hà:",
+   "explain": "",
+   "items": [
+    {
+     "text": "Dung lượng lưu trữ thông tin số hiện nay rất nhỏ, chỉ đủ chứa vài nghìn trang văn bản.",
+     "ok": false
+    },
+    {
+     "text": "Thông tin số được nhiều tổ chức và cá nhân thu thập, lưu trữ trên các hệ thống máy chủ, đám mây.",
+     "ok": true
+    },
+    {
+     "text": "Mọi hình ảnh và bài hát tải về từ Internet đều thuộc quyền sở hữu của người tải về.",
+     "ok": false
+    },
+    {
+     "text": "Thông tin trong môi trường số có độ tin cậy rất khác nhau nên người dùng cần biết chọn lọc.",
+     "ok": true
+    }
+   ],
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "rdlsqwel",
+   "type": "tf",
+   "stem": "Lớp 8B được giao nhiệm vụ thực hiện dự án tuyên truyền về phân loại rác thải tại nguồn ở địa phương. Bạn Khoa đã chủ động tìm kiếm thông tin về quy định phân loại rác, tác hại của rác thải nhựa và các mô hình tái chế hiệu quả. Sau đây là các nhận định về giá trị của thông tin bạn Khoa tìm được:",
+   "explain": "",
+   "items": [
+    {
+     "text": "Các số liệu thống kê về rác thải nhựa chỉ làm bài thuyết trình dài dòng, không có tác dụng thuyết phục người nghe.",
+     "ok": false
+    },
+    {
+     "text": "Thông tin về quy định phân loại rác hiện hành giúp nội dung tuyên truyền của lớp chính xác và đúng pháp luật.",
+     "ok": true
+    },
+    {
+     "text": "Tham khảo các mô hình tái chế thành công giúp lớp đề xuất được giải pháp thiết thực, dễ áp dụng tại trường.",
+     "ok": true
+    },
+    {
+     "text": "Chỉ cần tìm thông tin ở một trang web bất kì đầu tiên là đủ, không cần đối chiếu thêm nguồn nào khác.",
+     "ok": false
+    }
+   ],
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "4f6sjya6",
+   "type": "tf",
+   "stem": "Cô thủ thư lập bảng tính theo dõi tiền phạt trả sách trễ hạn của học sinh. Tại ô C1 nhập mức phạt cố định là 2000 (đồng/ngày). Ở bảng theo dõi, cột D ghi Số ngày trễ (từ D4 đến D15), cột E tính Tiền phạt với công thức tại ô E4 là =D4*$C$1. Sau đây là các nhận định về công thức trên:",
+   "explain": "",
+   "items": [
+    {
+     "text": "Trong công thức tại ô E4, địa chỉ $C$1 là địa chỉ tuyệt đối vì có dấu $ đứng trước cả tên cột và tên hàng.",
+     "ok": true
+    },
+    {
+     "text": "Khi sao chép công thức từ ô E4 xuống ô E5, địa chỉ D4 vẫn giữ nguyên là D4.",
+     "ok": false
+    },
+    {
+     "text": "Nếu viết công thức ở ô E4 là =D4*C1 rồi sao chép xuống các ô phía dưới thì vẫn tính đúng tiền phạt.",
+     "ok": false
+    },
+    {
+     "text": "Khi sao chép công thức =D4*$C$1 từ ô E4 xuống ô E7, công thức tại ô E7 sẽ tự động cập nhật thành =D7*$C$1.",
+     "ok": true
+    }
+   ],
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "kfz2wv9e",
+   "type": "tf",
+   "stem": "Ban tổ chức giải chạy việt dã cấp trường lưu danh sách vận động viên và thành tích chạy (tính bằng giây) trong một tệp văn bản Word. Giáo viên Thể dục cần chuyển dữ liệu sang phần mềm bảng tính để xếp hạng và trao giải. Sau đây là các nhận định về cách xử lí dữ liệu này:",
+   "explain": "",
+   "items": [
+    {
+     "text": "Để xác định nhanh 3 vận động viên có thời gian chạy ngắn nhất, giáo viên nên sắp xếp cột thành tích theo thứ tự tăng dần.",
+     "ok": true
+    },
+    {
+     "text": "Dữ liệu bảng sau khi sao chép từ tệp văn bản sang trang tính sẽ biến thành hình ảnh nên không thể dùng hàm tính toán.",
+     "ok": false
+    },
+    {
+     "text": "Giáo viên có thể dùng hàm MIN để tìm thời gian chạy nhanh nhất và hàm AVERAGE để tính thành tích trung bình.",
+     "ok": true
+    },
+    {
+     "text": "Để lọc ra chỉ những vận động viên đạt thành tích dưới 60 giây, giáo viên phải xoá thủ công các dòng còn lại.",
+     "ok": false
+    }
+   ],
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "rglm0ws2",
+   "type": "essay",
+   "stem": "Em hãy nêu 4 biểu hiện vi phạm đạo đức, pháp luật hoặc thiếu văn hoá khi sử dụng công nghệ kĩ thuật số trong đời sống hằng ngày.",
+   "explain": "",
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "ll3oggn8",
+   "type": "essay",
+   "stem": "Trong phần mềm bảng tính, em hãy phân biệt địa chỉ tương đối và địa chỉ tuyệt đối. Mỗi địa chỉ cho một ví dụ?",
+   "explain": "",
+   "topicId": "w40gy8lt"
+  },
+  {
+   "id": "uu2j07ro",
+   "type": "essay",
+   "stem": "Khi soạn thảo một bản phiếu khảo sát bằng phần mềm soạn thảo văn bản, em hãy nêu thao tác tạo danh sách",
+   "explain": "",
+   "topicId": "w40gy8lt"
   }
  ]
 }
