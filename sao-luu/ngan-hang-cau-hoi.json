@@ -1,11 +1,11 @@
 {
  "meta": {
-  "title": "Ôn tập Tin học",
+  "title": "Ôn tập Tin học 9",
   "subject": "Bộ câu hỏi mẫu – thay bằng câu hỏi của thầy cô",
   "sheetUrl": "https://script.google.com/macros/s/AKfycbx_4knkUfMQaPJxaCzUd2BiQzjOvbwEZg3xj30L2H5MK9Pofi7o8H3DpKwuIr59rj4bRg/exec",
   "siteUrl": "",
   "freePractice": true,
-  "savedAt": 1798032671046,
+  "savedAt": 1798036164862,
   "types": {
    "tf": true,
    "sa": true,
@@ -25,7 +25,13 @@
    "id": "hn1riwb8",
    "khoi": "9",
    "chuong": "",
-   "ten": "Đề cương ôn tập HKI"
+   "ten": "Đề cương ôn tập 9"
+  },
+  {
+   "id": "w40gy8lt",
+   "khoi": "",
+   "chuong": "",
+   "ten": "Đề cương ôn tập Tin học 8"
   }
  ],
  "questions": [
