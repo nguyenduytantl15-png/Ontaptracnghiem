@@ -5,7 +5,7 @@
   "sheetUrl": "https://script.google.com/macros/s/AKfycbx_4knkUfMQaPJxaCzUd2BiQzjOvbwEZg3xj30L2H5MK9Pofi7o8H3DpKwuIr59rj4bRg/exec",
   "siteUrl": "",
   "freePractice": true,
-  "savedAt": 1798601096591,
+  "savedAt": 1798601668653,
   "types": {
    "tf": true,
    "sa": true,
@@ -1021,6 +1021,106 @@
    "stem": "Khi soạn thảo một bản phiếu khảo sát bằng phần mềm soạn thảo văn bản, em hãy nêu thao tác tạo danh sách",
    "explain": "",
    "topicId": "w40gy8lt"
+  },
+  {
+   "id": "qnlhozp9",
+   "type": "tf",
+   "stem": "Để chuẩn bị bài thuyết trình về cách phòng chống dịch bệnh sốt xuất huyết vào mùa mưa, bạn An tìm kiếm thông tin trên mạng và đọc được một bài viết hướng dẫn sử dụng lá cây theo kinh nghiệm truyền miệng trên diễn đàn rao vặt, bên cạnh đó là tài liệu khuyến cáo chính thức của Bộ Y tế vừa ban hành.",
+   "explain": "",
+   "items": [
+    {
+     "text": "Việc đánh giá chất lượng thông tin trước khi áp dụng giúp An tránh truyền đạt kiến thức phản khoa học gây hại cho sức khỏe cộng đồng.",
+     "ok": true
+    },
+    {
+     "text": "Mẹo chữa bệnh trên diễn đàn rao vặt có nhiều lượt bình luận khen ngợi nên hoàn toàn đảm bảo tính chính xác và tính sử dụng được.",
+     "ok": false
+    },
+    {
+     "text": "Nếu tiếp nhận và chia sẻ thông tin y tế sai lệch, người đọc có thể điều trị sai cách và làm dịch bệnh lây lan nghiêm trọng hơn.",
+     "ok": true
+    },
+    {
+     "text": "Tài liệu khuyến cáo của Bộ Y tế ban hành từ nhiều năm trước luôn đảm bảo tính mới nhất cho mọi tình huống dịch bệnh hiện tại.",
+     "ok": false
+    }
+   ],
+   "topicId": "hn1riwb8"
+  },
+  {
+   "id": "dnvdjx73",
+   "type": "tf",
+   "stem": "Trong tiết thực hành Tin học, bạn Hùng sử dụng phần mềm sơ đồ tư duy để tổng hợp tư liệu cho dự án tìm hiểu về các loài động vật quý hiếm ở Việt Nam.",
+   "explain": "",
+   "items": [
+    {
+     "text": "Hùng có thể đính kèm một đoạn video quay cảnh sinh hoạt của loài sao la vào nhánh tương ứng trên sơ đồ tư duy.",
+     "ok": true
+    },
+    {
+     "text": "Khi đính kèm tệp văn bản vào sơ đồ tư duy, nội dung toàn bộ tệp văn bản đó sẽ tự động trải kín bề mặt trang sơ đồ.",
+     "ok": false
+    },
+    {
+     "text": "Phần mềm sơ đồ tư duy hỗ trợ chèn hình ảnh minh họa và đính kèm tệp trang tính thống kê số lượng cá thể còn lại.",
+     "ok": true
+    },
+    {
+     "text": "Mỗi nhánh trên sơ đồ tư duy chỉ được phép đính kèm tối đa một loại dữ liệu duy nhất là hình ảnh hoặc văn bản.",
+     "ok": false
+    }
+   ],
+   "topicId": "hn1riwb8"
+  },
+  {
+   "id": "rb20o0y2",
+   "type": "tf",
+   "stem": "Chị Hoa tạo một bảng tính quản lí thu chi gia đình gồm các cột: Ngày, Khoản mục, Loại giao dịch (Thu hoặc Chi), Số tiền. Chị áp dụng công cụ Data Validation và hàm COUNTIF để kiểm soát việc nhập dữ liệu hằng ngày.",
+   "explain": "",
+   "items": [
+    {
+     "text": "Thiết lập xác thực dữ liệu cho cột Ngày giúp ngăn chặn việc nhập sai định dạng ngày tháng hoặc nhập ngày nằm ngoài tháng đang theo dõi.",
+     "ok": true
+    },
+    {
+     "text": "Hàm COUNTIF cho phép đếm số lần chi tiêu cho một khoản mục cụ thể như \"Tiền điện\" hoặc \"Học phí\" trong bảng dữ liệu.",
+     "ok": true
+    },
+    {
+     "text": "Khi chọn chế độ cảnh báo lỗi là Information trong Data Validation, phần mềm tuyệt đối không cho phép người dùng nhập giá trị ngoài quy định.",
+     "ok": false
+    },
+    {
+     "text": "Hàm COUNTIF có thể tự động tính tổng số tiền đã chi tiêu cho từng khoản mục mà không cần dùng đến hàm SUMIF.",
+     "ok": false
+    }
+   ],
+   "topicId": "hn1riwb8"
+  },
+  {
+   "id": "zccil50g",
+   "type": "tf",
+   "stem": "Khi tổ chức dữ liệu cho dự án quản lí tài chính gia đình, học sinh cần nắm đúng các nguyên tắc về trang tính và cấu trúc bảng dữ liệu.",
+   "explain": "",
+   "items": [
+    {
+     "text": "Trang tính Thu và Chi đều cần có các cột Ngày, Khoản thu/chi và Số tiền.",
+     "ok": false
+    },
+    {
+     "text": "Cấu trúc dữ liệu trong bảng tính thu/chi có thể chỉnh tùy thích không cần quan tâm việc tổng hợp dữ liệu sau này.",
+     "ok": true
+    },
+    {
+     "text": "Không cần phân biệt giữa Khoản thu và Khoản chi vì đều là dữ liệu tài chính.",
+     "ok": true
+    },
+    {
+     "text": "Danh sách các khoản thu hoặc chi có thể được điều chỉnh theo thực tế của mỗi gia đình.",
+     "ok": false
+    }
+   ],
+   "topicId": "hn1riwb8"
   }
  ]
 }
