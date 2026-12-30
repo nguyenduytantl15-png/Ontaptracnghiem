@@ -5,7 +5,7 @@
   "sheetUrl": "https://script.google.com/macros/s/AKfycbx_4knkUfMQaPJxaCzUd2BiQzjOvbwEZg3xj30L2H5MK9Pofi7o8H3DpKwuIr59rj4bRg/exec",
   "siteUrl": "",
   "freePractice": true,
-  "savedAt": 1798601668653,
+  "savedAt": 1798604205798,
   "types": {
    "tf": true,
    "sa": true,
@@ -1074,6 +1074,7 @@
   },
   {
    "id": "rb20o0y2",
+   "topicId": "hn1riwb8",
    "type": "tf",
    "stem": "Chị Hoa tạo một bảng tính quản lí thu chi gia đình gồm các cột: Ngày, Khoản mục, Loại giao dịch (Thu hoặc Chi), Số tiền. Chị áp dụng công cụ Data Validation và hàm COUNTIF để kiểm soát việc nhập dữ liệu hằng ngày.",
    "explain": "",
@@ -1094,33 +1095,32 @@
      "text": "Hàm COUNTIF có thể tự động tính tổng số tiền đã chi tiêu cho từng khoản mục mà không cần dùng đến hàm SUMIF.",
      "ok": false
     }
-   ],
-   "topicId": "hn1riwb8"
+   ]
   },
   {
    "id": "zccil50g",
+   "topicId": "hn1riwb8",
    "type": "tf",
    "stem": "Khi tổ chức dữ liệu cho dự án quản lí tài chính gia đình, học sinh cần nắm đúng các nguyên tắc về trang tính và cấu trúc bảng dữ liệu.",
    "explain": "",
    "items": [
     {
      "text": "Trang tính Thu và Chi đều cần có các cột Ngày, Khoản thu/chi và Số tiền.",
-     "ok": false
+     "ok": true
     },
     {
      "text": "Cấu trúc dữ liệu trong bảng tính thu/chi có thể chỉnh tùy thích không cần quan tâm việc tổng hợp dữ liệu sau này.",
-     "ok": true
+     "ok": false
     },
     {
      "text": "Không cần phân biệt giữa Khoản thu và Khoản chi vì đều là dữ liệu tài chính.",
-     "ok": true
+     "ok": false
     },
     {
      "text": "Danh sách các khoản thu hoặc chi có thể được điều chỉnh theo thực tế của mỗi gia đình.",
-     "ok": false
+     "ok": true
     }
-   ],
-   "topicId": "hn1riwb8"
+   ]
   }
  ]
 }
