@@ -5,7 +5,7 @@
   "sheetUrl": "https://script.google.com/macros/s/AKfycbx_4knkUfMQaPJxaCzUd2BiQzjOvbwEZg3xj30L2H5MK9Pofi7o8H3DpKwuIr59rj4bRg/exec",
   "siteUrl": "",
   "freePractice": true,
-  "savedAt": 1798379747113,
+  "savedAt": 1798601096591,
   "types": {
    "tf": true,
    "sa": true,
@@ -403,6 +403,7 @@
   },
   {
    "id": "uy0fwghc",
+   "topicId": "hn1riwb8",
    "type": "tf",
    "stem": "Khi tạo bài trình chiếu hoặc sơ đồ tư duy, học sinh cần tuân thủ một số nguyên tắc để việc trình bày thông tin trở nên trực quan, rõ ràng và thu hút người xem.",
    "explain": "",
@@ -413,18 +414,17 @@
     },
     {
      "text": "Có thể dùng rất nhiều màu sắc khác nhau trên cùng một trang chiếu để tạo sự nổi bật.",
-     "ok": true
+     "ok": false
     },
     {
      "text": "Nên sử dụng cỡ chữ lớn hơn cho tiêu đề và các nhánh chính trong sơ đồ tư duy.",
-     "ok": false
+     "ok": true
     },
     {
      "text": "Không nên đưa video vì có dung lượng lớn không phù hợp để dễ chia sẻ trong môi trường số.",
      "ok": false
     }
-   ],
-   "topicId": "hn1riwb8"
+   ]
   },
   {
    "id": "xxxtpmnj",
